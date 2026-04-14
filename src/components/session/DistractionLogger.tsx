@@ -3,7 +3,6 @@ import Modal from '../ui/Modal'
 import Button from '../ui/Button'
 import { cn } from '../../lib/utils'
 import type { DistractionType, DistractionCategory } from '../../types'
-import { DISTRACTION_CATEGORY_LABELS } from '../../types'
 import { Smartphone, MessageSquare, AppWindow, BrainCircuit, Ear, MoreHorizontal } from 'lucide-react'
 
 interface DistractionLoggerProps {

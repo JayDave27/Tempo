@@ -7,10 +7,7 @@ interface TimerProps {
 
 export default function Timer({ seconds, plannedDurationMin }: TimerProps) {
   const displayTime = formatTimerDisplay(seconds)
-  
-  const progress = plannedDurationMin 
-    ? Math.min((seconds / (plannedDurationMin * 60)) * 100, 100)
-    : null
+  void plannedDurationMin
 
   return (
     <div className="text-center">

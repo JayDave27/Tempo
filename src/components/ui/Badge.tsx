@@ -1,10 +1,10 @@
 import { type ReactNode } from 'react'
 import { cn } from '../../lib/utils'
-import type { SessionType } from '../../types'
+import type { DistractionType, SessionType } from '../../types'
 
 interface BadgeProps {
   children: ReactNode
-  variant?: 'default' | 'success' | 'warning' | 'error' | SessionType
+  variant?: 'default' | 'success' | 'warning' | 'error' | SessionType | DistractionType
   className?: string
 }
 
